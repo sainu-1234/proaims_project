@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:proaims__project/features/bottomnavigationbar/view/bottomnavbar_screen.dart';
 import 'package:proaims__project/features/splash/view/splash_screen.dart';
 
 void main() {
@@ -10,6 +11,9 @@ class MyApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return MaterialApp(debugShowCheckedModeBanner: false, home: SplashScreen());
+    return MaterialApp(
+      debugShowCheckedModeBanner: false,
+      home: BottomnavbarScreen(),
+    );
   }
 }

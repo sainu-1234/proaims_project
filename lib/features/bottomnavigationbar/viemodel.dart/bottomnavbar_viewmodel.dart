@@ -1,0 +1,3 @@
+class BottomnavbarViewmodel {
+  void bottomnavbarFetch() {}
+}
